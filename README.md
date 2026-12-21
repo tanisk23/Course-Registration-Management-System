@@ -18,9 +18,8 @@ information, and course registrations.
 -   JDK
 
 ## Sample Menu
-========================================
-     COURSE REGISTRATION SYSTEM
-========================================
+
+============COURSE REGISTRATION SYSTEM =============
 
 1. Add Student
 2. View All Students
@@ -31,7 +30,7 @@ information, and course registrations.
 7. View Student Registrations
 8. Exit
 
-========================================
+
 Enter your choice:
 
 ## Project Structure
