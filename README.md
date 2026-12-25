@@ -32,7 +32,7 @@ information, and course registrations.
 
 
 Enter your choice:
-
+```text
 ## Project Structure
 
 Course-Registration-Management-System/
@@ -47,7 +47,7 @@ Course-Registration-Management-System/
 │   └── RegistrationManager.java
 └── Util/
     └── InputValidator.java
-
+```
 
 
 ### Compile and Run
